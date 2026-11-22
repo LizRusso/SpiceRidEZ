@@ -1,0 +1,1 @@
+- [Grenada ride-sharing scope](grenada-product-scope.md) — Launch market, rider and driver audiences, five languages, and requested payment methods.
