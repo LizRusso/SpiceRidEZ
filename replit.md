@@ -1,10 +1,11 @@
-# [Project name]
+# Isle Ride — Grenada
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+A mobile ride-sharing preview for Grenada, with rider booking and driver trip workflows.
 
 ## Run & Operate
 
 - `pnpm --filter @workspace/api-server run dev` — run the API server (port 5000)
+- `pnpm --filter @workspace/isle-ride run dev` — managed Expo mobile workflow
 - `pnpm run typecheck` — full typecheck across all packages
 - `pnpm run build` — typecheck + build all packages
 - `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
@@ -30,11 +31,14 @@ _Populate as you build — non-obvious choices a reader couldn't infer from the 
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+The initial release is a local-device preview, not a live transport service. Rider and driver roles share locally persisted trip state on the same device. There is no real dispatch, identity verification, payment processing, or payout service yet. Do not present indicative fares as approved commercial rates.
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
+- Launch market: Grenada; both rider and driver experiences.
+- Languages: English, German, Chinese, French, and Spanish.
+- Requested payments: cash, cards, bank transfers, and direct bank-account charges.
+- Both the business and receiving bank account are based in Grenada; validate merchant eligibility before integrating electronic payments.
 
 ## Gotchas
 
