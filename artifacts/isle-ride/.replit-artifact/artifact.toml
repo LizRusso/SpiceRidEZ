@@ -1,6 +1,6 @@
 kind = "mobile"
 previewPath = "/"
-title = "Isle Ride — Grenada"
+title = "SpiceRidEZ"
 description = "A Grenada ride-sharing mobile app preview for riders and drivers, with EC dollar fares, English, German, Chinese, French and Spanish, saved trip workflows, and transparent cash versus unconnected electronic payment options."
 version = "1.0.0"
 id = "artifacts/isle-ride"

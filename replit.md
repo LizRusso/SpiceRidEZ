@@ -1,4 +1,4 @@
-# Isle Ride — Grenada
+# SpiceRidEZ
 
 A mobile ride-sharing preview for Grenada, with rider booking and driver trip workflows.
 

@@ -1,5 +1,5 @@
 /**
- * Isle Ride palette — drawn from Grenada: deep lagoon teal, nutmeg-mace coral,
+ * SpiceRidEZ palette — drawn from Grenada: deep lagoon teal, nutmeg-mace coral,
  * flag gold, rainforest green, and warm Grand Anse sand.
  */
 const colors = {

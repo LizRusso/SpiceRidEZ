@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "Isle Ride — Grenada",
+    "name": "SpiceRidEZ",
     "slug": "isle-ride",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -20,7 +20,7 @@
       [
         "expo-location",
         {
-          "locationWhenInUsePermission": "Isle Ride uses your location only when you tap Use my location, to set a ride pickup point."
+          "locationWhenInUsePermission": "SpiceRidEZ uses your location only when you tap Use my location, to set a ride pickup point."
         }
       ]
     ],
