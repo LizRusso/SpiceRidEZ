@@ -64,4 +64,4 @@ pnpm --filter @workspace/isle-ride run dev     # Expo mobile app
 
 ## About me
 
-I'm Elizabeth Russo. I build web and mobile apps and internal tools with AI-assisted development, plus WordPress/Elementor sites. I'm available for freelance work on Upwork.
+I'm Elizabeth Russo. I have an MBA in Organizational Behavior and HR Management. I build web and mobile apps with AI-assisted development, with a focus on workforce management tools like scheduling. I also build WordPress/Elementor sites. I'm available for freelance work on [Upwork](https://www.upwork.com/freelancers/lizrusso4you).
